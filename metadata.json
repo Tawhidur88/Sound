@@ -1,0 +1,6 @@
+{
+  "name": "RootlessJamesDSP",
+  "description": "Rootless audio digital signal processor with 15-band parametric EQ, tube simulator, bass boost, stereo crossfeed, compander, reverb, AutoEQ import, and real-time playback capture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

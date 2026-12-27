@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">RootlessJamesDSP</string>
+
+    <!-- Navigation tabs -->
+    <string name="nav_eq">EQ</string>
+    <string name="nav_effects">DSP</string>
+    <string name="nav_presets">Presets</string>
+    <string name="nav_engine">Engine</string>
+
+    <!-- Status labels -->
+    <string name="status_active">ACTIVE</string>
+    <string name="status_bypassed">BYPASSED</string>
+    <string name="status_capturing">CAPTURING</string>
+    <string name="status_auditioning">AUDITIONING</string>
+    <string name="status_session_attached">SESSION ATTACHED</string>
+    <string name="status_standby">STANDBY</string>
+
+    <!-- Equalizer screen -->
+    <string name="eq_title">Equalizer</string>
+    <string name="eq_subtitle">15-Band Parametric Response</string>
+    <string name="eq_pregain">Pre-Gain</string>
+    <string name="eq_flatten">Flatten</string>
+    <string name="eq_autoeq">AutoEQ</string>
+    <string name="eq_view_curve">Curve</string>
+    <string name="eq_view_faders">Faders</string>
+    <string name="eq_audition_header">Live Signal Audition</string>
+    <string name="eq_audition_play">Play</string>
+    <string name="eq_audition_stop">Stop</string>
+    <string name="eq_audition_pick_file">Audio File</string>
+
+    <!-- Effects screen -->
+    <string name="fx_title">DSP Rack</string>
+    <string name="fx_subtitle">Modular Audio Signal Chain</string>
+    <string name="fx_limiter_title">Master Output &amp; Limiter</string>
+    <string name="fx_limiter_desc">Brickwall peak protection and master trim</string>
+    <string name="fx_bass_title">Dynamic Bass Boost</string>
+    <string name="fx_bass_desc">Resonant low-shelf sub-harmonic enhancement</string>
+    <string name="fx_tube_title">Analog Tube Simulator</string>
+    <string name="fx_tube_desc">Asymmetric valve saturation and 2nd harmonics</string>
+    <string name="fx_stage_title">Stereo Width &amp; Crossfeed</string>
+    <string name="fx_stage_desc">Mid/Side expansion and BS2B headphone crossfeed</string>
+    <string name="fx_compander_title">Dynamic Compander</string>
+    <string name="fx_compander_desc">RMS loudness balancing and dynamic shaping</string>
+    <string name="fx_reverb_title">Acoustic Convolver &amp; Reverb</string>
+    <string name="fx_reverb_desc">Stereo Schroeder room &amp; hall impulse profiles</string>
+    <string name="fx_autoeq_title">Headphone AutoEQ Calibration</string>
+    <string name="fx_autoeq_desc">Import 10 or 15-band AutoEQ GraphicEQ .txt curves</string>
+
+    <!-- Presets screen -->
+    <string name="presets_title">Presets</string>
+    <string name="presets_subtitle">Reference &amp; Custom Profiles</string>
+    <string name="presets_save_current">Save Preset</string>
+    <string name="presets_import">Import</string>
+    <string name="presets_export">Export</string>
+    <string name="presets_search_hint">Search presets…</string>
+
+    <!-- Engine screen -->
+    <string name="engine_title">Audio Engine</string>
+    <string name="engine_subtitle">Rootless Routing &amp; Telemetry</string>
+    <string name="engine_start_capture">Start System Capture</string>
+    <string name="engine_stop_capture">Stop System Capture</string>
+    <string name="engine_attach_session">Attach Output Session</string>
+    <string name="engine_capture_note">Android 10+ rootless capture processes playback from apps that allow audio capture (ALLOW_CAPTURE_BY_ALL). Apps that block capture will pass through unprocessed.</string>
+    <string name="engine_dynamic_color">Use Dynamic Material Color</string>
+    <string name="engine_reset_dsp">Reset All Effects to Flat</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">DSP Audio Engine</string>
+    <string name="notification_channel_desc">Shows active rootless audio processing controls</string>
+    <string name="notification_title">RootlessJamesDSP Active</string>
+    <string name="notification_text">Processing audio stream in real time</string>
+    <string name="notification_action_bypass">Toggle Bypass</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_master_power">Toggle master DSP processing</string>
+    <string name="cd_hero_banner">Acoustic frequency wave banner</string>
+    <string name="cd_headphones_art">Planar magnetic reference headphones</string>
+    <string name="cd_delete_preset">Delete custom preset</string>
+    <string name="cd_export_preset">Export preset as JSON</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_clear_search">Clear search</string>
+</resources>

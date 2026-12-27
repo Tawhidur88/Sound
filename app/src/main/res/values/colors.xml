@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_canvas">#FF0E1014</color>
+    <color name="teal_signal">#FF00E5C3</color>
+    <color name="amber_peak">#FFFFB347</color>
+</resources>
